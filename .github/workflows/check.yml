@@ -14,10 +14,15 @@ jobs:
       - run: npm run build
       - run: git diff --exit-code -- dist/offline-assets.json dist/sw.js
       # Uses the runner's installed Chrome; playwright-core downloads no browser.
-      - name: Check pending submissions, saved references and arithmetic traces in Chrome
+      - name: Check practice sessions, recovery and saved work in Chrome
+        timeout-minutes: 10
         run: |
           npm install --no-save playwright-core@1.62.1
           node tests/submission-browser.mjs
           node tests/reference-trace-browser.mjs
+          node tests/backup-import-browser.mjs
+          node tests/generation-browser.mjs
+          node tests/stalled-checker-browser.mjs
+          node tests/storage-quota-browser.mjs
         env:
           BROWSER_EXECUTABLE: /usr/bin/google-chrome
