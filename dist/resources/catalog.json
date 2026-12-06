@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "project": "avenquellis-web",
   "title": "Avenquellis resource library",
-  "fetchedAt": "2026-12-05T11:52:00.154Z",
-  "attemptedAt": "2026-12-05T11:51:42.888Z",
+  "fetchedAt": "2026-12-06T11:49:05.307Z",
+  "attemptedAt": "2026-12-06T11:48:48.026Z",
   "status": "live",
   "errors": [],
   "excludedSeeds": [],
@@ -44,18 +44,18 @@
         "visualization"
       ],
       "stars": 3369,
-      "forks": 1629,
-      "pushedAt": "2026-12-05T10:19:15.000Z",
+      "forks": 1630,
+      "pushedAt": "2026-12-05T17:48:59.000Z",
       "license": null,
       "category": "mathematics",
       "sourceQuery": "topic:mathematics",
-      "fetchedAt": "2026-12-05T11:51:45.679Z",
+      "fetchedAt": "2026-12-06T11:48:50.761Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:mathematics"
       ],
-      "score": 87.64,
+      "score": 87.62,
       "reason": "Mathematics and visualization resource; 3369 GitHub stars."
     },
     {
@@ -71,20 +71,20 @@
         "jsxgraph",
         "mathematics"
       ],
-      "stars": 1512,
+      "stars": 1513,
       "forks": 221,
       "pushedAt": "2026-12-04T11:55:27.000Z",
       "license": "LGPL-3.0",
       "category": "mathematics",
       "sourceQuery": "topic:mathematics",
-      "fetchedAt": "2026-12-05T11:51:45.679Z",
+      "fetchedAt": "2026-12-06T11:48:50.761Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:mathematics"
       ],
-      "score": 85.87,
-      "reason": "Mathematics and visualization resource; 1512 GitHub stars."
+      "score": 85.85,
+      "reason": "Mathematics and visualization resource; 1513 GitHub stars."
     },
     {
       "id": 100203010,
@@ -106,13 +106,13 @@
       "license": "MIT",
       "category": "mathematics",
       "sourceQuery": "topic:mathematics",
-      "fetchedAt": "2026-12-05T11:51:45.679Z",
+      "fetchedAt": "2026-12-06T11:48:50.761Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:mathematics"
       ],
-      "score": 83.99,
+      "score": 83.98,
       "reason": "Mathematics and visualization resource; 1856 GitHub stars."
     },
     {
@@ -135,13 +135,13 @@
       "license": "Unlicense",
       "category": "mathematics",
       "sourceQuery": "topic:mathematics",
-      "fetchedAt": "2026-12-05T11:51:45.679Z",
+      "fetchedAt": "2026-12-06T11:48:50.761Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:mathematics"
       ],
-      "score": 80.53,
+      "score": 80.52,
       "reason": "Mathematics and visualization resource; 505 GitHub stars."
     },
     {
@@ -177,13 +177,13 @@
       "license": "MIT",
       "category": "mathematics",
       "sourceQuery": "topic:mathematics",
-      "fetchedAt": "2026-12-05T11:51:45.679Z",
+      "fetchedAt": "2026-12-06T11:48:50.761Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:mathematics"
       ],
-      "score": 80.14,
+      "score": 80.13,
       "reason": "Mathematics and visualization resource; 2580 GitHub stars."
     },
     {
@@ -209,20 +209,20 @@
         "search",
         "sort"
       ],
-      "stars": 34948,
-      "forks": 7919,
-      "pushedAt": "2026-12-04T03:31:11.000Z",
+      "stars": 34951,
+      "forks": 7924,
+      "pushedAt": "2026-12-05T15:22:25.000Z",
       "license": "MIT",
       "category": "mathematics",
       "sourceQuery": "topic:mathematics",
-      "fetchedAt": "2026-12-05T11:51:45.679Z",
+      "fetchedAt": "2026-12-06T11:48:50.761Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:mathematics"
       ],
-      "score": 72.68,
-      "reason": "Mathematics and visualization resource; 34948 GitHub stars."
+      "score": 72.69,
+      "reason": "Mathematics and visualization resource; 34951 GitHub stars."
     },
     {
       "id": 85371262,
@@ -251,20 +251,20 @@
         "traveling-salesman",
         "tree-algorithms"
       ],
-      "stars": 18923,
+      "stars": 18924,
       "forks": 4515,
       "pushedAt": "2026-11-09T15:46:08.000Z",
       "license": "MIT",
       "category": "mathematics",
       "sourceQuery": "topic:mathematics",
-      "fetchedAt": "2026-12-05T11:51:45.679Z",
+      "fetchedAt": "2026-12-06T11:48:50.761Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:mathematics"
       ],
-      "score": 70.72,
-      "reason": "Mathematics and visualization resource; 18923 GitHub stars."
+      "score": 70.7,
+      "reason": "Mathematics and visualization resource; 18924 GitHub stars."
     },
     {
       "id": 1149023093,
@@ -292,20 +292,20 @@
         "speech-processing",
         "statistics"
       ],
-      "stars": 7827,
-      "forks": 971,
+      "stars": 7830,
+      "forks": 972,
       "pushedAt": "2026-11-30T05:19:18.000Z",
       "license": "Apache-2.0",
       "category": "mathematics",
       "sourceQuery": "topic:mathematics",
-      "fetchedAt": "2026-12-05T11:51:45.679Z",
+      "fetchedAt": "2026-12-06T11:48:50.761Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:mathematics"
       ],
-      "score": 69.33,
-      "reason": "Mathematics and visualization resource; 7827 GitHub stars."
+      "score": 69.3,
+      "reason": "Mathematics and visualization resource; 7830 GitHub stars."
     },
     {
       "id": 54614238,
@@ -335,12 +335,12 @@
         "utils"
       ],
       "stars": 6042,
-      "forks": 1385,
-      "pushedAt": "2026-12-05T02:31:27.000Z",
+      "forks": 1388,
+      "pushedAt": "2026-12-06T02:03:07.000Z",
       "license": "Apache-2.0",
       "category": "mathematics",
       "sourceQuery": "topic:mathematics",
-      "fetchedAt": "2026-12-05T11:51:45.679Z",
+      "fetchedAt": "2026-12-06T11:48:50.761Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
@@ -361,20 +361,20 @@
         "programming-language",
         "visualization"
       ],
-      "stars": 8028,
+      "stars": 8029,
       "forks": 363,
       "pushedAt": "2026-11-06T07:53:31.000Z",
       "license": "MIT",
       "category": "mathematics",
       "sourceQuery": "topic:mathematics",
-      "fetchedAt": "2026-12-05T11:51:45.679Z",
+      "fetchedAt": "2026-12-06T11:48:50.761Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:mathematics"
       ],
-      "score": 68.78,
-      "reason": "Mathematics and visualization resource; 8028 GitHub stars."
+      "score": 68.76,
+      "reason": "Mathematics and visualization resource; 8029 GitHub stars."
     },
     {
       "id": 97086543,
@@ -397,20 +397,20 @@
         "sort",
         "sorting-algorithms"
       ],
-      "stars": 34278,
-      "forks": 5832,
+      "stars": 34282,
+      "forks": 5831,
       "pushedAt": "2026-03-07T14:45:13.000Z",
       "license": "GPL-3.0",
       "category": "mathematics",
       "sourceQuery": "topic:mathematics",
-      "fetchedAt": "2026-12-05T11:51:45.679Z",
+      "fetchedAt": "2026-12-06T11:48:50.761Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:mathematics"
       ],
-      "score": 68.4,
-      "reason": "Mathematics and visualization resource; 34278 GitHub stars."
+      "score": 68.39,
+      "reason": "Mathematics and visualization resource; 34282 GitHub stars."
     },
     {
       "id": 847885,
@@ -430,20 +430,20 @@
         "svg",
         "typography"
       ],
-      "stars": 10957,
-      "forks": 1191,
+      "stars": 10958,
+      "forks": 1189,
       "pushedAt": "2026-07-03T13:37:32.000Z",
       "license": "Apache-2.0",
       "category": "mathematics",
       "sourceQuery": "topic:mathematics",
-      "fetchedAt": "2026-12-05T11:51:45.679Z",
+      "fetchedAt": "2026-12-06T11:48:50.761Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:mathematics"
       ],
-      "score": 67.22,
-      "reason": "Mathematics and visualization resource; 10957 GitHub stars."
+      "score": 67.21,
+      "reason": "Mathematics and visualization resource; 10958 GitHub stars."
     },
     {
       "id": 1377159,
@@ -457,18 +457,18 @@
         "theorem-proving"
       ],
       "stars": 5693,
-      "forks": 783,
-      "pushedAt": "2026-12-04T18:15:35.000Z",
+      "forks": 784,
+      "pushedAt": "2026-12-05T16:06:10.000Z",
       "license": "LGPL-2.1",
       "category": "proofs",
       "sourceQuery": "topic:theorem-proving",
-      "fetchedAt": "2026-12-05T11:51:53.075Z",
+      "fetchedAt": "2026-12-06T11:48:58.160Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:theorem-proving"
       ],
-      "score": 73.76,
+      "score": 73.75,
       "reason": "Formal proof references resource; 5693 GitHub stars."
     },
     {
@@ -498,20 +498,20 @@
         "theorem-proving",
         "verified-code"
       ],
-      "stars": 2938,
+      "stars": 2939,
       "forks": 130,
       "pushedAt": "2026-10-22T19:27:09.000Z",
       "license": "MIT",
       "category": "proofs",
       "sourceQuery": "topic:theorem-proving",
-      "fetchedAt": "2026-12-05T11:51:53.075Z",
+      "fetchedAt": "2026-12-06T11:48:58.160Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:theorem-proving"
       ],
-      "score": 71.27,
-      "reason": "Formal proof references resource; 2938 GitHub stars."
+      "score": 71.25,
+      "reason": "Formal proof references resource; 2939 GitHub stars."
     },
     {
       "id": 1176678872,
@@ -538,20 +538,20 @@
         "sparql",
         "theorem-proving"
       ],
-      "stars": 3194,
-      "forks": 360,
+      "stars": 3195,
+      "forks": 361,
       "pushedAt": "2026-12-04T10:46:11.000Z",
       "license": "MIT",
       "category": "proofs",
       "sourceQuery": "topic:theorem-proving",
-      "fetchedAt": "2026-12-05T11:51:53.075Z",
+      "fetchedAt": "2026-12-06T11:48:58.160Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:theorem-proving"
       ],
-      "score": 57.49,
-      "reason": "Formal proof references resource; 3194 GitHub stars."
+      "score": 57.47,
+      "reason": "Formal proof references resource; 3195 GitHub stars."
     },
     {
       "id": 684776900,
@@ -569,20 +569,20 @@
         "proof",
         "theorem-proving"
       ],
-      "stars": 26200,
+      "stars": 26213,
       "forks": 848,
       "pushedAt": "2026-12-04T11:27:19.000Z",
       "license": "Apache-2.0",
       "category": "proofs",
       "sourceQuery": "topic:theorem-proving",
-      "fetchedAt": "2026-12-05T11:51:53.075Z",
+      "fetchedAt": "2026-12-06T11:48:58.160Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:theorem-proving"
       ],
-      "score": 47.06,
-      "reason": "Formal proof references resource; 26200 GitHub stars."
+      "score": 47.04,
+      "reason": "Formal proof references resource; 26213 GitHub stars."
     },
     {
       "id": 18411972,
@@ -604,20 +604,20 @@
         "theorem-proving",
         "verification"
       ],
-      "stars": 3159,
+      "stars": 3161,
       "forks": 270,
       "pushedAt": "2026-12-04T10:38:05.000Z",
       "license": "Apache-2.0",
       "category": "proofs",
       "sourceQuery": "topic:theorem-proving",
-      "fetchedAt": "2026-12-05T11:51:53.075Z",
+      "fetchedAt": "2026-12-06T11:48:58.160Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:theorem-proving"
       ],
-      "score": 42.47,
-      "reason": "Formal proof references resource; 3159 GitHub stars."
+      "score": 42.44,
+      "reason": "Formal proof references resource; 3161 GitHub stars."
     },
     {
       "id": 6138801,
@@ -635,17 +635,17 @@
       ],
       "stars": 1241,
       "forks": 118,
-      "pushedAt": "2026-12-04T18:44:25.000Z",
+      "pushedAt": "2026-12-06T03:38:23.000Z",
       "license": "BSD-3-Clause",
       "category": "proofs",
       "sourceQuery": "topic:theorem-proving",
-      "fetchedAt": "2026-12-05T11:51:53.075Z",
+      "fetchedAt": "2026-12-06T11:48:58.160Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:theorem-proving"
       ],
-      "score": 40.45,
+      "score": 40.46,
       "reason": "Formal proof references resource; 1241 GitHub stars."
     },
     {
@@ -668,13 +668,13 @@
       "license": "MIT",
       "category": "proofs",
       "sourceQuery": "topic:theorem-proving",
-      "fetchedAt": "2026-12-05T11:51:53.075Z",
+      "fetchedAt": "2026-12-06T11:48:58.160Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:theorem-proving"
       ],
-      "score": 40.17,
+      "score": 40.15,
       "reason": "Formal proof references resource; 1353 GitHub stars."
     },
     {
@@ -704,20 +704,20 @@
         "web-security",
         "webapps"
       ],
-      "stars": 1052,
-      "forks": 84,
-      "pushedAt": "2026-12-04T13:05:39.000Z",
+      "stars": 1053,
+      "forks": 85,
+      "pushedAt": "2026-12-05T18:14:53.000Z",
       "license": "Apache-2.0",
       "category": "proofs",
       "sourceQuery": "topic:theorem-proving",
-      "fetchedAt": "2026-12-05T11:51:53.075Z",
+      "fetchedAt": "2026-12-06T11:48:58.160Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:theorem-proving"
       ],
       "score": 40.09,
-      "reason": "Formal proof references resource; 1052 GitHub stars."
+      "reason": "Formal proof references resource; 1053 GitHub stars."
     },
     {
       "id": 32944298,
@@ -725,20 +725,20 @@
       "url": "https://github.com/Z3Prover/z3",
       "description": "The Z3 Theorem Prover",
       "topics": [],
-      "stars": 13054,
-      "forks": 1746,
-      "pushedAt": "2026-12-05T06:42:58.000Z",
+      "stars": 13056,
+      "forks": 1748,
+      "pushedAt": "2026-12-06T05:44:42.000Z",
       "license": null,
       "category": "proofs",
       "sourceQuery": "repo:z3prover/z3",
-      "fetchedAt": "2026-12-05T11:52:00.154Z",
+      "fetchedAt": "2026-12-06T11:49:05.307Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "repo:z3prover/z3"
       ],
       "score": 30.57,
-      "reason": "Formal proof references resource; 13054 GitHub stars."
+      "reason": "Formal proof references resource; 13056 GitHub stars."
     },
     {
       "id": 129571436,
@@ -749,20 +749,20 @@
         "lean",
         "lean4"
       ],
-      "stars": 10661,
-      "forks": 1177,
-      "pushedAt": "2026-12-05T10:00:21.000Z",
+      "stars": 10683,
+      "forks": 1180,
+      "pushedAt": "2026-12-06T10:42:04.000Z",
       "license": "Apache-2.0",
       "category": "proofs",
       "sourceQuery": "repo:leanprover/lean4",
-      "fetchedAt": "2026-12-05T11:51:57.803Z",
+      "fetchedAt": "2026-12-06T11:49:02.939Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "repo:leanprover/lean4"
       ],
       "score": 30.14,
-      "reason": "Formal proof references resource; 10661 GitHub stars."
+      "reason": "Formal proof references resource; 10683 GitHub stars."
     },
     {
       "id": 365697493,
@@ -772,20 +772,20 @@
       "topics": [
         "lean4"
       ],
-      "stars": 4756,
-      "forks": 2014,
-      "pushedAt": "2026-12-05T11:06:35.000Z",
+      "stars": 4761,
+      "forks": 2021,
+      "pushedAt": "2026-12-06T10:01:32.000Z",
       "license": "Apache-2.0",
       "category": "proofs",
       "sourceQuery": "repo:leanprover-community/mathlib4",
-      "fetchedAt": "2026-12-05T11:51:55.449Z",
+      "fetchedAt": "2026-12-06T11:49:00.563Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "repo:leanprover-community/mathlib4"
       ],
       "score": 28.39,
-      "reason": "Formal proof references resource; 4756 GitHub stars."
+      "reason": "Formal proof references resource; 4761 GitHub stars."
     },
     {
       "id": 787574978,
@@ -797,20 +797,20 @@
         "physics",
         "theorem-proving"
       ],
-      "stars": 928,
-      "forks": 267,
+      "stars": 935,
+      "forks": 268,
       "pushedAt": "2026-12-05T06:01:05.000Z",
       "license": "Apache-2.0",
       "category": "proofs",
       "sourceQuery": "topic:theorem-proving",
-      "fetchedAt": "2026-12-05T11:51:53.075Z",
+      "fetchedAt": "2026-12-06T11:48:58.160Z",
       "provenance": "github",
       "stale": false,
       "sourceQueries": [
         "topic:theorem-proving"
       ],
-      "score": 24.83,
-      "reason": "Formal proof references resource; 928 GitHub stars."
+      "score": 24.82,
+      "reason": "Formal proof references resource; 935 GitHub stars."
     }
   ]
 }
