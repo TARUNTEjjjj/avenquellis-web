@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "b207f4d30b73ba6a9cf78633",
+  "version": "ba8529d325a0223d58a7593a",
   "totalBytes": 802296,
   "assetCount": 44,
   "assets": [
@@ -47,7 +47,7 @@
     {
       "url": "index.html",
       "bytes": 4497,
-      "sha256": "bece87005ed2a0b266f131c9bea36f931251c2979df1ac28d928633c53b46f1c"
+      "sha256": "703f0b4ad2bbe36075bed0a823d4c44e516f0c655013ca8ed66461ab916f6b2d"
     },
     {
       "url": "lib/advanced-templates.js",

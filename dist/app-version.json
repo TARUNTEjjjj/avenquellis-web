@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "project": "avenquellis-web",
-  "version": "638b2b8d72751968205462739c752f19cf44df5041f9cb531502ec3458d3dfc0",
+  "version": "3a7ef30b2a1c231fed785e960356c64208c480b17dcfdaefeec72b8e6de71aa5",
   "workers": [
     {
       "scope": "/",
       "script": "/sw.js",
-      "version": "638b2b8d72751968205462739c752f19cf44df5041f9cb531502ec3458d3dfc0"
+      "version": "3a7ef30b2a1c231fed785e960356c64208c480b17dcfdaefeec72b8e6de71aa5"
     },
     {
       "scope": "/resources/",
       "script": "/resources/offline-worker.js",
-      "version": "638b2b8d72751968205462739c752f19cf44df5041f9cb531502ec3458d3dfc0"
+      "version": "3a7ef30b2a1c231fed785e960356c64208c480b17dcfdaefeec72b8e6de71aa5"
     }
   ]
 }
